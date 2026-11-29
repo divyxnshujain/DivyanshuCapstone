@@ -1,0 +1,7 @@
+Decimal to Binary Representation
+
+5 = 101
+10 = 1010
+15 = 1111
+20 = 10100
+25 = 11001

@@ -1,0 +1,40 @@
+/home/Divyanshu/DivyanshuCapstone/Linux
+total 24
+drwxr-xr-x 2 Divyanshu Divyanshu 4096 Nov 29 09:48 .
+drwxr-xr-x 7 Divyanshu Divyanshu 4096 Nov 29 09:39 ..
+-rw-r--r-- 1 Divyanshu Divyanshu   84 Nov 29 09:46 binary.txt
+-rw-r--r-- 1 Divyanshu Divyanshu   40 Nov 29 09:48 commands_output.txt
+-rw-r--r-- 1 Divyanshu Divyanshu 5463 Nov 29 09:41 system_info.txt
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.1  24496 15440 ?        Ss   09:38   0:01 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  09:38   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   09:38   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  09:38   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          50  0.0  0.2  50396 16964 ?        S<s  09:38   0:00 /usr/lib/systemd/systemd-journald
+systemd+      82  0.0  0.1  22428 14428 ?        Ss   09:38   0:00 /usr/lib/systemd/systemd-resolved
+root          88  0.4  0.1  34836 12084 ?        Ss   09:38   0:02 /usr/lib/systemd/systemd-udevd
+root         112  0.0  0.0   2888  2016 ?        Ss   09:38   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         113  0.0  0.0  34620  7336 ?        S    09:38   0:00 (udev-worker)
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         410G  207G  204G  51% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   36K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  540K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G  104K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G  104K  3.8G   1% /mnt/wslg/doc
+C:\             410G  207G  204G  51% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           760M   12K  760M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       589Mi       6.7Gi       4.1Mi       263Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
